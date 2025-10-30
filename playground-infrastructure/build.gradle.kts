@@ -1,21 +1,18 @@
 plugins {
     kotlin("jvm")
-}
+    kotlin("plugin.spring")
+    kotlin("plugin.jpa")
 
-group = "com.example"
-version = "0.0.1-SNAPSHOT"
-
-repositories {
-    mavenCentral()
 }
 
 dependencies {
-    testImplementation(kotlin("test"))
+    implementation(project(":playground-domain"))
+
+    implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+
+    runtimeOnly("com.h2database:h2")
+
+    testImplementation("org.springframework.boot:spring-boot-starter-test")
 }
 
-tasks.test {
-    useJUnitPlatform()
-}
-kotlin {
-    jvmToolchain(21)
-}
+kotlin { jvmToolchain(21) }

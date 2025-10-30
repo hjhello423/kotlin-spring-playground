@@ -1,21 +1,16 @@
 plugins {
     kotlin("jvm")
-}
+    kotlin("plugin.spring")
 
-group = "com.example"
-version = "0.0.1-SNAPSHOT"
-
-repositories {
-    mavenCentral()
 }
 
 dependencies {
+    implementation(project(":playground-domain"))
+
+    implementation("org.springframework:spring-context")
+    implementation("org.springframework:spring-tx")
+
     testImplementation(kotlin("test"))
 }
 
-tasks.test {
-    useJUnitPlatform()
-}
-kotlin {
-    jvmToolchain(21)
-}
+kotlin { jvmToolchain(21) }

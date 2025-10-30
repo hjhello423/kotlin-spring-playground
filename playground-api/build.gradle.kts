@@ -1,10 +1,21 @@
-dependencies {
-    implementation(project(":playground-domain"))
-    implementation("org.jetbrains.kotlin:kotlin-reflect")
-    implementation("org.springframework.boot:spring-boot-starter-web")
+plugins {
+    id("org.springframework.boot")
+    id("io.spring.dependency-management")
+    kotlin("jvm")
+    kotlin("plugin.spring")
 
-    // Kotest 및 테스트 관련 의존성
-    testImplementation("io.kotest:kotest-runner-junit5-jvm:5.8.0")
-    testImplementation("io.kotest.extensions:kotest-extensions-spring:1.1.3")
+}
+
+dependencies {
+    implementation(project(":playground-application"))
+    implementation(project(":playground-domain"))
+    implementation(project(":playground-infrastructure"))
+
+    implementation("org.springframework.boot:spring-boot-starter-web")
+    implementation("org.springframework.boot:spring-boot-starter-validation")
+    implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
+
     testImplementation("org.springframework.boot:spring-boot-starter-test")
 }
+
+kotlin { jvmToolchain(21)}

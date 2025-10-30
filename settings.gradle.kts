@@ -4,7 +4,9 @@ plugins {
 
 rootProject.name = "kotlin-spring-playground"
 
-include("playground-api")
-include("playground-application")
-include("playground-domain")
-include("playground-infrastructure")
+include(
+    "playground-api",
+    "playground-application",
+    "playground-domain",
+    "playground-infrastructure"
+)
