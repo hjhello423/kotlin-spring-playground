@@ -20,7 +20,7 @@ class UserAccount(
     var name: String,
 
     @Column(nullable = false)
-    var createdAt: LocalDateTime = LocalDateTime.now()
+    var createdAt: LocalDateTime? = LocalDateTime.now()
 ) {
 
     @PrePersist
