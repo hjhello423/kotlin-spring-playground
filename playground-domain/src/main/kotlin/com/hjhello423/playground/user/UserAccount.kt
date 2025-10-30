@@ -1,4 +1,4 @@
-package com.hjhello423.demo.user
+package com.hjhello423.playground.user
 
 import jakarta.persistence.*
 import java.time.LocalDateTime

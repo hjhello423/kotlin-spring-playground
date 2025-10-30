@@ -1,4 +1,4 @@
-package com.hjhello423.demo.user
+package com.hjhello423.playground.user
 
 interface UserAccountRepository {
     fun save(entity: UserAccount): UserAccount

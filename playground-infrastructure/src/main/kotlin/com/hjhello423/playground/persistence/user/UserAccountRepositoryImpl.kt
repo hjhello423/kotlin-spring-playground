@@ -1,7 +1,7 @@
 package com.hjhello423.playground.persistence.user
 
-import com.hjhello423.demo.user.UserAccount
-import com.hjhello423.demo.user.UserAccountRepository
+import com.hjhello423.playground.user.UserAccount
+import com.hjhello423.playground.user.UserAccountRepository
 import org.springframework.stereotype.Repository
 
 @Repository

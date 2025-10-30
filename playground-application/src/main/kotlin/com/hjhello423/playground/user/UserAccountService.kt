@@ -1,7 +1,5 @@
 package com.hjhello423.playground.user
 
-import com.hjhello423.demo.user.UserAccount
-import com.hjhello423.demo.user.UserAccountRepository
 import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
 

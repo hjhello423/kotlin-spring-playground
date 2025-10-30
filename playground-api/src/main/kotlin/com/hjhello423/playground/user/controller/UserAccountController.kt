@@ -1,6 +1,6 @@
 package com.hjhello423.playground.user.controller
 
-import com.hjhello423.demo.user.UserAccount
+import com.hjhello423.playground.user.UserAccount
 import com.hjhello423.playground.user.UserAccountService
 import jakarta.validation.constraints.Email
 import jakarta.validation.constraints.NotBlank
